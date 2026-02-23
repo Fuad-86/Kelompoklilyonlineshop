@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kelompok Lily | Es Blewah Segar Homemade</title>
+    <link rel="stylesheet" href="style.css" /> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </head>
+  <body>
+
+    <!-- Navbar Floating Pill -->
+    <header class="navbar-container">
+      <nav class="nav-pill">
+        <div class="logo-area">
+          <div class="logo-circle">
+    <img src="logotoko.jpeg" alt="Logo Kelompok Lily">
+</div>
+          <div class="logo-text">
+            <h4>Kelompok Lily</h4>
+            <span>Homemade Kitchen</span>
+          </div>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#products">PRODUCTS</a></li>
+          <li><a href="#social">SOCIAL</a></li>
+        </ul>
+        <button class="contact-btn" onclick="openCart()">
+            <i class="fa-solid fa-basket-shopping"></i> (<span id="cart-count">0</span>)
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="container">
+      <div class="hero-card">
+        <div class="hero-text">
+          <h1>Only Serve Our Best For You</h1>
+          <p>Es Blewah homemade premium dari <b>Kelompok Lily</b> menggunakan buah blewah segar pilihan. Manis alami, higienis, dan tanpa pemanis buatan. Dapat mengembalikan kesegaran setelah seharian berpuasa.</p>
+          <div class="hero-btns">
+            <button class="btn-dark" onclick="window.location.href='#products'">Daftar Menu</button>
+            <button class="btn-outline" onclick="window.location.href='#social'">Eksplor</button>
+          </div>
+        </div> 
+        <div class="hero-img">
+          <!-- Placeholder gambar es blewah -->
+          <img src="gambarproduk.jpeg" alt="kelompok lily">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="container section-margin">
+      <div class="services-card">
+        <div class="services-img">
+          <img src="postesblewah.png" alt="Layanan LiliTeam">
+        </div>
+        <div class="services-content">
+          <h2>Our Services</h2>
+          <div class="accordion">
+            <div class="acc-item">
+                <div class="acc-header">Es Blewah Delivery <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="acc-content"> Kami melayani delivery area kota Banyuwangi ke alamat anda. </div>
+            </div>
+            <div class="acc-item">
+                <div class="acc-header">Order Online <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="acc-content"> Anda dapat membeli produk kami melalui website kami di sini. </div>
+            </div>
+            <div class="acc-item">
+                <div class="acc-header">Chat On WhatsApp <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="acc-content"> Kami melayani obrolan melalui WhatsApp. </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery / Menu Section (4 Produk) -->
+    <section id="products" class="container section-margin">
+      <div class="gallery-header">
+        <h2 style="color: white; margin-bottom: 20px;">Daftar Menu</h2>
+      </div>
+      <div class="product-grid" id="product-list">
+        <!-- Produk di-render via JS -->
+      </div>
+    </section>
+
+    <!-- Social Connect Section -->
+    <section id="social" class="container section-margin text-center">
+      <div class="social-card">
+        <h2>Connect With Us</h2>
+        <p>Klik tombol di bawah untuk terhubung langsung dengan Kelompok Lily.</p>
+        <div class="social-links-list">
+          <a href="https://wa.me/6283140151386" target="_blank" class="social-btn">
+    <i class="fa-brands fa-whatsapp"></i> WhatsApp Order
+</a>                                          
+          <a href="https://www.instagram.com/zolasiga" class="social-btn"><i class="fa-brands fa-instagram"></i> Instagram </a>
+          <a href="#location" class="social-btn"><i class="fa-solid fa-location-dot"></i> Lokasi Dapur Kami</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="container section-margin">
+        <div class="location-card">
+            <div class="loc-text">
+                <h2>Our Location</h2>
+                <p>Taman Baru, Kec. Banyuwangi, Kabupaten Banyuwangi, Jawa Timur 68416</p>
+                <span class="status"><i class="fa-regular fa-clock"></i> Buka saat Bulan Ramadhan</span>
+            </div>
+            <div class="loc-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d494.88908923950004!2d114.36136048640847!3d-8.219914987899699!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sid!4v1771866432215!5m2!1sen!2sid" width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3 class="highlight">Kelompok Lily</h3>
+          <p>Membawa kesegaran alami blewah ke meja makan Anda dengan bahan premium langsung dari petani.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Layanan Kami</h3>
+          <ul>
+            <li>Es Blewah Delivery</li>
+            <li>Order Online</li>
+            <li>Chat On WhatsApp</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Kelompok Lily. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Sidebar Keranjang -->
+    <div id="cart-sidebar" class="cart-sidebar">
+      <div class="cart-header">
+        <h2>Keranjang Anda</h2>
+        <span class="close-cart" onclick="closeCart()">&times;</span>
+      </div>
+      <div id="cart-items-container" class="cart-items-list"></div>
+      <div class="cart-footer">
+        <div class="total-row"><span>Total:</span><span id="cart-total-amount">Rp 0</span></div>
+        <button class="btn-checkout" onclick="processCheckoutAll()">Checkout WhatsApp</button>
+      </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay" onclick="closeCart()"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
